@@ -1,0 +1,1 @@
+This wiki will be the main source of information for all things related to the desktop app or any UI design topic for structuraid.

@@ -7,3 +7,4 @@
   - [[Dev notes]]
 - [[UI Design]]
 - [[CAD/Graphic Libraries Comparison]]
+- [[Three.js notes]]

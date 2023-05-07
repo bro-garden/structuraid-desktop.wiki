@@ -26,5 +26,5 @@ Also, arithmetics are supported
 ```js
 const beamWidth = new Length(30, 'cm')
 
-const area = beamHeight * beamWidth //=> 150000
+const area = beamHeight * beamWidth //=> 150000 (squared milimeters)
 ```

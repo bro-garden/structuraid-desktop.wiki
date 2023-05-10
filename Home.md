@@ -16,5 +16,3 @@ This repository is an Electron Desktop Application that will contain all the UI 
 - [Structuraid Core Wiki](https://github.com/pradaing/structuraid-core/wiki)
 - [Structuraid Installer Wiki](https://github.com/PradaIng/structuraid-installer/wiki)
 - [Sructuraid Core API documentation](https://rubydoc.info/github/PradaIng/structuraid-core/main)
-
-hey there
